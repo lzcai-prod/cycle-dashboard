@@ -3,13 +3,9 @@
   "unit": "percent",
   "frequency": "monthly",
   "source": "https://fred.stlouisfed.org/series/TCU",
-  "updated": "2026-11-27T16:20:50Z",
-  "count": 230,
+  "updated": "2026-11-30T18:42:28Z",
+  "count": 229,
   "data": [
-    [
-      "2007-09-01",
-      80.757
-    ],
     [
       "2007-10-01",
       80.5161
