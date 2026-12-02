@@ -38,5 +38,13 @@
     "bonds": "falling",
     "equities": "falling",
     "commodities": "falling"
+  },
+  {
+    "date": "2026-12-02",
+    "stage": 4,
+    "label": "Late Expansion",
+    "bonds": "falling",
+    "equities": "rising",
+    "commodities": "falling"
   }
 ]
