@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-02T01:37:35Z",
+  "computed_at": "2026-12-03T06:35:10Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -8,10 +8,10 @@
     "bonds": {
       "name": "Bond Barometer (10Y Treasury Yield)",
       "status": "ok",
-      "current": 4.93,
-      "current_date": "2026-11-30",
-      "ma_200d": 4.6149,
-      "pct_from_ma": 6.83,
+      "current": 5.06,
+      "current_date": "2026-12-01",
+      "ma_200d": 4.6197,
+      "pct_from_ma": 9.53,
       "above_ma": true,
       "inversion": true,
       "inversion_reason": "Yields are inverse to bond prices. Yield above MA = bond prices falling.",
@@ -21,10 +21,10 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 7404.2002,
-      "current_date": "2026-12-01",
-      "ma_200d": 7359.671,
-      "pct_from_ma": 0.61,
+      "current": 7401.2598,
+      "current_date": "2026-12-02",
+      "ma_200d": 7362.4612,
+      "pct_from_ma": 0.53,
       "above_ma": true,
       "inversion": false,
       "inversion_reason": null,
@@ -34,10 +34,10 @@
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 45.91,
-      "current_date": "2026-11-30",
-      "ma_200d": 48.3054,
-      "pct_from_ma": -4.96,
+      "current": 47.42,
+      "current_date": "2026-12-02",
+      "ma_200d": 48.3737,
+      "pct_from_ma": -1.97,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -62,7 +62,7 @@
   "threshold_alerts": {
     "yield_curve_inversion": {
       "name": "Yield Curve Inversion (10Y - 2Y < 0)",
-      "value": 0.19,
+      "value": 0.21,
       "threshold": 0,
       "triggered": false,
       "interpretation": "normal \u2014 positive slope",
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.6,
+      "value": 3.51,
       "one_year_low": 2.6,
-      "widening_from_low": 1.0,
+      "widening_from_low": 0.91,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,7 +82,7 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 21.96,
+      "value": 19.26,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,
@@ -101,9 +101,9 @@
     },
     "oil_yoy": {
       "name": "WTI Oil Year-over-Year Change",
-      "current_price": 82.24,
-      "year_ago_price": 59.11,
-      "yoy_pct": 39.13,
+      "current_price": 86.72,
+      "year_ago_price": 59.47,
+      "yoy_pct": 45.82,
       "warning_threshold_pct": 80,
       "triggered": false,
       "interpretation": "normal",
