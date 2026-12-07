@@ -3,13 +3,9 @@
   "unit": "claims",
   "frequency": "weekly",
   "source": "https://fred.stlouisfed.org/series/ICSA",
-  "updated": "2026-12-04T14:29:59Z",
-  "count": 1000,
+  "updated": "2026-12-07T18:46:24Z",
+  "count": 999,
   "data": [
-    [
-      "2007-10-06",
-      316000.0
-    ],
     [
       "2007-10-13",
       335000.0

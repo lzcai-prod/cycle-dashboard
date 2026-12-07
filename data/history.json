@@ -46,5 +46,13 @@
     "bonds": "falling",
     "equities": "rising",
     "commodities": "falling"
+  },
+  {
+    "date": "2026-12-07",
+    "stage": 6,
+    "label": "Full Recession",
+    "bonds": "falling",
+    "equities": "falling",
+    "commodities": "falling"
   }
 ]
