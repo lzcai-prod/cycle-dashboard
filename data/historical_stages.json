@@ -12561,8 +12561,8 @@
     "date": "2026-12-04",
     "stage": 6,
     "bonds_sig": "falling",
-    "bonds_val": 5.08,
-    "bonds_ma": 4.6453,
+    "bonds_val": 5.01,
+    "bonds_ma": 4.6449,
     "equities_sig": "falling",
     "equities_val": 7297.07,
     "equities_ma": 7365.63,
@@ -12574,13 +12574,13 @@
     "date": "2026-12-11",
     "stage": 6,
     "bonds_sig": "falling",
-    "bonds_val": 5.08,
-    "bonds_ma": 4.6505,
+    "bonds_val": 5.01,
+    "bonds_ma": 4.6547,
     "equities_sig": "falling",
-    "equities_val": 7224.53,
-    "equities_ma": 7367.56,
+    "equities_val": 7244.88,
+    "equities_ma": 7369.32,
     "commodities_sig": "falling",
-    "commodities_val": 45.935,
-    "commodities_ma": 48.4829
+    "commodities_val": 46.02,
+    "commodities_ma": 48.5025
   }
 ]

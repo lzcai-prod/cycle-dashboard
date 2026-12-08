@@ -3,8 +3,8 @@
   "unit": "percent",
   "frequency": "daily",
   "source": "https://fred.stlouisfed.org/series/T10Y2Y",
-  "updated": "2026-12-07T18:46:19Z",
-  "count": 4791,
+  "updated": "2026-12-08T17:51:56Z",
+  "count": 4792,
   "data": [
     [
       "2007-10-09",
@@ -19168,6 +19168,10 @@
     ],
     [
       "2026-12-04",
+      0.22
+    ],
+    [
+      "2026-12-07",
       0.22
     ]
   ]
