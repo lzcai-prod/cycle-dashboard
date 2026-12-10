@@ -3,13 +3,9 @@
   "unit": "usd_per_barrel",
   "frequency": "daily",
   "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
-  "updated": "2026-12-09T20:13:12Z",
-  "count": 4754,
+  "updated": "2026-12-10T22:08:43Z",
+  "count": 4753,
   "data": [
-    [
-      "2007-10-10",
-      81.3
-    ],
     [
       "2007-10-11",
       83.05
