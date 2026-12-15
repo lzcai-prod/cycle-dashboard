@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-10T22:08:48Z",
+  "computed_at": "2026-12-15T00:56:47Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -8,10 +8,10 @@
     "bonds": {
       "name": "Bond Barometer (10Y Treasury Yield)",
       "status": "ok",
-      "current": 4.92,
-      "current_date": "2026-12-09",
-      "ma_200d": 4.6484,
-      "pct_from_ma": 5.84,
+      "current": 4.88,
+      "current_date": "2026-12-11",
+      "ma_200d": 4.657,
+      "pct_from_ma": 4.79,
       "above_ma": true,
       "inversion": true,
       "inversion_reason": "Yields are inverse to bond prices. Yield above MA = bond prices falling.",
@@ -21,10 +21,10 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 7046.5698,
-      "current_date": "2026-12-10",
-      "ma_200d": 7373.2644,
-      "pct_from_ma": -4.43,
+      "current": 6984.5801,
+      "current_date": "2026-12-14",
+      "ma_200d": 7374.5795,
+      "pct_from_ma": -5.29,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -34,10 +34,10 @@
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 46.02,
-      "current_date": "2026-12-10",
-      "ma_200d": 48.5113,
-      "pct_from_ma": -5.14,
+      "current": 44.61,
+      "current_date": "2026-12-14",
+      "ma_200d": 48.5357,
+      "pct_from_ma": -8.09,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -62,7 +62,7 @@
   "threshold_alerts": {
     "yield_curve_inversion": {
       "name": "Yield Curve Inversion (10Y - 2Y < 0)",
-      "value": 0.15,
+      "value": 0.14,
       "threshold": 0,
       "triggered": false,
       "interpretation": "normal \u2014 positive slope",
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.65,
+      "value": 3.8,
       "one_year_low": 2.6,
-      "widening_from_low": 1.05,
+      "widening_from_low": 1.2,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,7 +82,7 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 20.73,
+      "value": 23.25,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,
@@ -114,7 +114,7 @@
   "macro_indicators": {
     "discount_rate": {
       "name": "Discount Rate (Primary Credit)",
-      "value": 4.0,
+      "value": 4.25,
       "ma_200d": 3.83,
       "signal": "Rising (Tightening)",
       "interpretation": "The most influential indicator in the Bond Barometer. Rising rates press bond prices down.",
