@@ -12575,12 +12575,12 @@
     "stage": 6,
     "bonds_sig": "falling",
     "bonds_val": 4.86,
-    "bonds_ma": 4.6762,
+    "bonds_ma": 4.68,
     "equities_sig": "falling",
-    "equities_val": 6893.46,
-    "equities_ma": 7373.47,
+    "equities_val": 6930.08,
+    "equities_ma": 7373.77,
     "commodities_sig": "falling",
-    "commodities_val": 44.61,
-    "commodities_ma": 48.5668
+    "commodities_val": 44.531,
+    "commodities_ma": 48.5696
   }
 ]

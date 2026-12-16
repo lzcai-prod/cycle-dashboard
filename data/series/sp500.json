@@ -3,8 +3,8 @@
   "unit": "index_points",
   "frequency": "daily",
   "source": "https://finance.yahoo.com/quote/%5EGSPC/",
-  "updated": "2026-12-16T02:01:18Z",
-  "count": 4821,
+  "updated": "2026-12-16T16:51:20Z",
+  "count": 4822,
   "data": [
     [
       "2007-10-17",
@@ -19289,6 +19289,10 @@
     [
       "2026-12-15",
       6893.46
+    ],
+    [
+      "2026-12-16",
+      6930.0801
     ]
   ]
 }

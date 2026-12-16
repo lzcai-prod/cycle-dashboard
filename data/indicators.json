@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-16T02:01:19Z",
+  "computed_at": "2026-12-16T16:51:20Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -21,10 +21,10 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 6893.46,
-      "current_date": "2026-12-15",
-      "ma_200d": 7374.6387,
-      "pct_from_ma": -6.52,
+      "current": 6930.0801,
+      "current_date": "2026-12-16",
+      "ma_200d": 7375.2059,
+      "pct_from_ma": -6.04,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -34,10 +34,10 @@
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 44.61,
-      "current_date": "2026-12-14",
-      "ma_200d": 48.5357,
-      "pct_from_ma": -8.09,
+      "current": 44.531,
+      "current_date": "2026-12-16",
+      "ma_200d": 48.5443,
+      "pct_from_ma": -8.27,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.85,
+      "value": 3.91,
       "one_year_low": 2.6,
-      "widening_from_low": 1.25,
+      "widening_from_low": 1.31,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,13 +82,13 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 24.61,
+      "value": 25.4,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,
         "panic": 40
       },
-      "triggered_level": "normal",
+      "triggered_level": "elevated",
       "source": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     "sahm_rule": {
@@ -147,7 +147,7 @@
     },
     "capacity_util": {
       "name": "Capacity Utilization (Total Industry)",
-      "value": 76.76,
+      "value": 76.69,
       "threshold": 80.0,
       "signal": "Excess Capacity (Deflationary)",
       "interpretation": "Measures manufacturing tightness. High utilization signals late-stage expansion and impending inflation.",
