@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-16T16:51:20Z",
+  "computed_at": "2026-12-17T12:37:30Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -8,10 +8,10 @@
     "bonds": {
       "name": "Bond Barometer (10Y Treasury Yield)",
       "status": "ok",
-      "current": 4.86,
-      "current_date": "2026-12-14",
-      "ma_200d": 4.6612,
-      "pct_from_ma": 4.26,
+      "current": 4.84,
+      "current_date": "2026-12-15",
+      "ma_200d": 4.6655,
+      "pct_from_ma": 3.74,
       "above_ma": true,
       "inversion": true,
       "inversion_reason": "Yields are inverse to bond prices. Yield above MA = bond prices falling.",
@@ -21,10 +21,10 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 6930.0801,
+      "current": 6974.0801,
       "current_date": "2026-12-16",
-      "ma_200d": 7375.2059,
-      "pct_from_ma": -6.04,
+      "ma_200d": 7375.4259,
+      "pct_from_ma": -5.44,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -34,10 +34,10 @@
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 44.531,
+      "current": 44.7,
       "current_date": "2026-12-16",
-      "ma_200d": 48.5443,
-      "pct_from_ma": -8.27,
+      "ma_200d": 48.5451,
+      "pct_from_ma": -7.92,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -62,7 +62,7 @@
   "threshold_alerts": {
     "yield_curve_inversion": {
       "name": "Yield Curve Inversion (10Y - 2Y < 0)",
-      "value": 0.17,
+      "value": 0.19,
       "threshold": 0,
       "triggered": false,
       "interpretation": "normal \u2014 positive slope",
@@ -101,9 +101,9 @@
     },
     "oil_yoy": {
       "name": "WTI Oil Year-over-Year Change",
-      "current_price": 84.21,
-      "year_ago_price": 59.04,
-      "yoy_pct": 42.63,
+      "current_price": 77.73,
+      "year_ago_price": 56.97,
+      "yoy_pct": 36.44,
       "warning_threshold_pct": 80,
       "triggered": false,
       "interpretation": "normal",
@@ -130,8 +130,8 @@
     },
     "commercial_paper": {
       "name": "3-Month Commercial Paper Yield",
-      "value": 4.29,
-      "ma_12m": 4.05,
+      "value": 4.31,
+      "ma_12m": 4.09,
       "signal": "Rising Stress",
       "interpretation": "Primary financial component for the Stock Barometer. Rising short-term yields drain corporate liquidity.",
       "source": "https://fred.stlouisfed.org/series/DCPN3M"

@@ -3,13 +3,9 @@
   "unit": "index",
   "frequency": "daily",
   "source": "https://fred.stlouisfed.org/series/VIXCLS",
-  "updated": "2026-12-16T16:51:14Z",
-  "count": 4855,
+  "updated": "2026-12-17T12:37:26Z",
+  "count": 4854,
   "data": [
-    [
-      "2007-10-17",
-      18.54
-    ],
     [
       "2007-10-18",
       18.5
