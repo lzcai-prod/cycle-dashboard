@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-17T12:37:30Z",
+  "computed_at": "2026-12-18T12:12:42Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -8,10 +8,10 @@
     "bonds": {
       "name": "Bond Barometer (10Y Treasury Yield)",
       "status": "ok",
-      "current": 4.84,
-      "current_date": "2026-12-15",
-      "ma_200d": 4.6655,
-      "pct_from_ma": 3.74,
+      "current": 4.9,
+      "current_date": "2026-12-16",
+      "ma_200d": 4.6698,
+      "pct_from_ma": 4.93,
       "above_ma": true,
       "inversion": true,
       "inversion_reason": "Yields are inverse to bond prices. Yield above MA = bond prices falling.",
@@ -21,10 +21,10 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 6974.0801,
-      "current_date": "2026-12-16",
-      "ma_200d": 7375.4259,
-      "pct_from_ma": -5.44,
+      "current": 7196.6001,
+      "current_date": "2026-12-17",
+      "ma_200d": 7377.0614,
+      "pct_from_ma": -2.45,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -34,10 +34,10 @@
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 44.7,
-      "current_date": "2026-12-16",
-      "ma_200d": 48.5451,
-      "pct_from_ma": -7.92,
+      "current": 45.75,
+      "current_date": "2026-12-17",
+      "ma_200d": 48.5546,
+      "pct_from_ma": -5.78,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -62,7 +62,7 @@
   "threshold_alerts": {
     "yield_curve_inversion": {
       "name": "Yield Curve Inversion (10Y - 2Y < 0)",
-      "value": 0.19,
+      "value": 0.18,
       "threshold": 0,
       "triggered": false,
       "interpretation": "normal \u2014 positive slope",
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.91,
+      "value": 3.89,
       "one_year_low": 2.6,
-      "widening_from_low": 1.31,
+      "widening_from_low": 1.29,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,13 +82,13 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 25.4,
+      "value": 23.77,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,
         "panic": 40
       },
-      "triggered_level": "elevated",
+      "triggered_level": "normal",
       "source": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     "sahm_rule": {
@@ -115,7 +115,7 @@
     "discount_rate": {
       "name": "Discount Rate (Primary Credit)",
       "value": 4.25,
-      "ma_200d": 3.83,
+      "ma_200d": 3.84,
       "signal": "Rising (Tightening)",
       "interpretation": "The most influential indicator in the Bond Barometer. Rising rates press bond prices down.",
       "source": "https://fred.stlouisfed.org/series/DPCREDIT"
@@ -138,9 +138,9 @@
     },
     "jobless_claims": {
       "name": "Initial Jobless Claims (4-wk MA)",
-      "value": 193000.0,
-      "ma_4wk": 191750.0,
-      "ma_52wk": 207077.0,
+      "value": 181000.0,
+      "ma_4wk": 187000.0,
+      "ma_52wk": 206288.0,
       "signal": "Labor Strong",
       "interpretation": "Best high-frequency leading economic indicator. Rising claims signal economic topping.",
       "source": "https://fred.stlouisfed.org/series/ICSA"
