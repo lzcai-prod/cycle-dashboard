@@ -3,13 +3,9 @@
   "unit": "index_points",
   "frequency": "daily",
   "source": "https://finance.yahoo.com/quote/%5EGSPC/",
-  "updated": "2026-12-22T13:41:03Z",
-  "count": 4821,
+  "updated": "2026-12-23T13:19:24Z",
+  "count": 4820,
   "data": [
-    [
-      "2007-10-23",
-      1519.59
-    ],
     [
       "2007-10-24",
       1515.88

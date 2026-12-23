@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-22T13:41:03Z",
+  "computed_at": "2026-12-23T13:19:24Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -8,10 +8,10 @@
     "bonds": {
       "name": "Bond Barometer (10Y Treasury Yield)",
       "status": "ok",
-      "current": 4.98,
-      "current_date": "2026-12-18",
-      "ma_200d": 4.6789,
-      "pct_from_ma": 6.44,
+      "current": 5.02,
+      "current_date": "2026-12-21",
+      "ma_200d": 4.6833,
+      "pct_from_ma": 7.19,
       "above_ma": true,
       "inversion": true,
       "inversion_reason": "Yields are inverse to bond prices. Yield above MA = bond prices falling.",
@@ -62,7 +62,7 @@
   "threshold_alerts": {
     "yield_curve_inversion": {
       "name": "Yield Curve Inversion (10Y - 2Y < 0)",
-      "value": 0.16,
+      "value": 0.17,
       "threshold": 0,
       "triggered": false,
       "interpretation": "normal \u2014 positive slope",
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.65,
+      "value": 3.57,
       "one_year_low": 2.6,
-      "widening_from_low": 1.05,
+      "widening_from_low": 0.97,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,7 +82,7 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 17.39,
+      "value": 17.0,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,
@@ -115,15 +115,15 @@
     "discount_rate": {
       "name": "Discount Rate (Primary Credit)",
       "value": 4.25,
-      "ma_200d": 3.84,
+      "ma_200d": 3.85,
       "signal": "Rising (Tightening)",
       "interpretation": "The most influential indicator in the Bond Barometer. Rising rates press bond prices down.",
       "source": "https://fred.stlouisfed.org/series/DPCREDIT"
     },
     "m2_money": {
       "name": "M2 Money Supply (YoY Growth)",
-      "value": 23532.8,
-      "yoy_pct": 5.89,
+      "value": 23623.4,
+      "yoy_pct": 6.16,
       "signal": "Positive Liquidity",
       "interpretation": "Liquidity growth drives the transition from Stage 6 to Stage 1. Sustained contraction is a heavy drag.",
       "source": "https://fred.stlouisfed.org/series/M2SL"
