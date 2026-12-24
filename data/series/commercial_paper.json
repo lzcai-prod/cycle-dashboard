@@ -3,13 +3,9 @@
   "unit": "percent",
   "frequency": "daily",
   "source": "https://fred.stlouisfed.org/series/DCPN3M",
-  "updated": "2026-12-23T13:19:23Z",
+  "updated": "2026-12-24T13:28:54Z",
   "count": 3250,
   "data": [
-    [
-      "2007-10-24",
-      4.62
-    ],
     [
       "2007-10-26",
       4.51
@@ -13005,6 +13001,10 @@
     [
       "2026-12-18",
       4.35
+    ],
+    [
+      "2026-12-22",
+      4.34
     ]
   ]
 }
