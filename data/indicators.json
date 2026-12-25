@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-24T13:28:55Z",
+  "computed_at": "2026-12-25T13:18:09Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -21,23 +21,23 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 7378.4399,
-      "current_date": "2026-12-23",
-      "ma_200d": 7388.0554,
-      "pct_from_ma": -0.13,
-      "above_ma": false,
+      "current": 7430.9302,
+      "current_date": "2026-12-24",
+      "ma_200d": 7391.3311,
+      "pct_from_ma": 0.54,
+      "above_ma": true,
       "inversion": false,
       "inversion_reason": null,
-      "signal": "falling",
-      "signal_changed_date": "2026-12-04"
+      "signal": "rising",
+      "signal_changed_date": "2026-12-24"
     },
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 45.88,
-      "current_date": "2026-12-23",
-      "ma_200d": 48.5604,
-      "pct_from_ma": -5.52,
+      "current": 45.56,
+      "current_date": "2026-12-24",
+      "ma_200d": 48.5541,
+      "pct_from_ma": -6.17,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -46,23 +46,23 @@
     }
   },
   "stage": {
-    "stage": 6,
-    "label": "Full Recession",
+    "stage": 4,
+    "label": "Late Expansion",
     "bonds": "falling",
-    "equities": "falling",
+    "equities": "rising",
     "commodities": "falling"
   },
   "allocation": {
-    "bonds": "neutral",
-    "equities": "underweight",
-    "commodities": "underweight",
-    "cash": "maximum",
-    "rationale": "Everything falling. Maximum cash. Wait for bond barometer to turn up (Stage 1)."
+    "bonds": "underweight",
+    "equities": "neutral",
+    "commodities": "overweight",
+    "cash": "low",
+    "rationale": "Equities topping, commodities still strong. Watch for equity weakness."
   },
   "threshold_alerts": {
     "yield_curve_inversion": {
       "name": "Yield Curve Inversion (10Y - 2Y < 0)",
-      "value": 0.17,
+      "value": 0.19,
       "threshold": 0,
       "triggered": false,
       "interpretation": "normal \u2014 positive slope",
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.58,
+      "value": 3.55,
       "one_year_low": 2.6,
-      "widening_from_low": 0.98,
+      "widening_from_low": 0.95,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,7 +82,7 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 17.35,
+      "value": 15.68,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,
@@ -139,8 +139,8 @@
     "jobless_claims": {
       "name": "Initial Jobless Claims (4-wk MA)",
       "value": 181000.0,
-      "ma_4wk": 187000.0,
-      "ma_52wk": 206288.0,
+      "ma_4wk": 184500.0,
+      "ma_52wk": 205635.0,
       "signal": "Labor Strong",
       "interpretation": "Best high-frequency leading economic indicator. Rising claims signal economic topping.",
       "source": "https://fred.stlouisfed.org/series/ICSA"
