@@ -3,13 +3,9 @@
   "unit": "percent",
   "frequency": "daily",
   "source": "https://fred.stlouisfed.org/series/DGS10",
-  "updated": "2026-12-25T13:18:04Z",
-  "count": 4790,
+  "updated": "2026-12-28T15:52:19Z",
+  "count": 4789,
   "data": [
-    [
-      "2007-10-26",
-      4.41
-    ],
     [
       "2007-10-29",
       4.39
