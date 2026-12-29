@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-28T15:52:25Z",
+  "computed_at": "2026-12-29T14:43:10Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -8,10 +8,10 @@
     "bonds": {
       "name": "Bond Barometer (10Y Treasury Yield)",
       "status": "ok",
-      "current": 5.02,
-      "current_date": "2026-12-22",
-      "ma_200d": 4.6877,
-      "pct_from_ma": 7.09,
+      "current": 5.04,
+      "current_date": "2026-12-24",
+      "ma_200d": 4.6967,
+      "pct_from_ma": 7.31,
       "above_ma": true,
       "inversion": true,
       "inversion_reason": "Yields are inverse to bond prices. Yield above MA = bond prices falling.",
@@ -21,23 +21,23 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 7393.5698,
-      "current_date": "2026-12-28",
-      "ma_200d": 7394.9358,
-      "pct_from_ma": -0.02,
-      "above_ma": false,
+      "current": 7415.4502,
+      "current_date": "2026-12-29",
+      "ma_200d": 7398.9791,
+      "pct_from_ma": 0.22,
+      "above_ma": true,
       "inversion": false,
       "inversion_reason": null,
-      "signal": "falling",
-      "signal_changed_date": "2026-12-28"
+      "signal": "rising",
+      "signal_changed_date": "2026-12-24"
     },
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 44.84,
+      "current": 45.04,
       "current_date": "2026-12-28",
-      "ma_200d": 48.5386,
-      "pct_from_ma": -7.62,
+      "ma_200d": 48.5396,
+      "pct_from_ma": -7.21,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -46,18 +46,18 @@
     }
   },
   "stage": {
-    "stage": 6,
-    "label": "Full Recession",
+    "stage": 4,
+    "label": "Late Expansion",
     "bonds": "falling",
-    "equities": "falling",
+    "equities": "rising",
     "commodities": "falling"
   },
   "allocation": {
-    "bonds": "neutral",
-    "equities": "underweight",
-    "commodities": "underweight",
-    "cash": "maximum",
-    "rationale": "Everything falling. Maximum cash. Wait for bond barometer to turn up (Stage 1)."
+    "bonds": "underweight",
+    "equities": "neutral",
+    "commodities": "overweight",
+    "cash": "low",
+    "rationale": "Equities topping, commodities still strong. Watch for equity weakness."
   },
   "threshold_alerts": {
     "yield_curve_inversion": {
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.55,
+      "value": 3.53,
       "one_year_low": 2.6,
-      "widening_from_low": 0.95,
+      "widening_from_low": 0.93,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,7 +82,7 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 14.82,
+      "value": 15.43,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,
