@@ -3,13 +3,9 @@
   "unit": "percentage_points",
   "frequency": "monthly",
   "source": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-  "updated": "2026-12-30T13:50:59Z",
-  "count": 229,
+  "updated": "2026-12-31T14:02:44Z",
+  "count": 228,
   "data": [
-    [
-      "2007-10-01",
-      0.2
-    ],
     [
       "2007-11-01",
       0.23

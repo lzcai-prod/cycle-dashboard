@@ -3,13 +3,9 @@
   "unit": "billions_usd",
   "frequency": "monthly",
   "source": "https://fred.stlouisfed.org/series/M2SL",
-  "updated": "2026-12-30T13:51:00Z",
-  "count": 230,
+  "updated": "2026-12-31T14:02:46Z",
+  "count": 229,
   "data": [
-    [
-      "2007-10-01",
-      7429.0
-    ],
     [
       "2007-11-01",
       7454.0
