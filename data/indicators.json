@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-31T14:02:48Z",
+  "computed_at": "2027-01-01T14:42:07Z",
   "ma_period": {
     "days": 200,
     "label": "200-day (~10 month)"
@@ -8,10 +8,10 @@
     "bonds": {
       "name": "Bond Barometer (10Y Treasury Yield)",
       "status": "ok",
-      "current": 5.07,
-      "current_date": "2026-12-29",
-      "ma_200d": 4.7049,
-      "pct_from_ma": 7.76,
+      "current": 5.06,
+      "current_date": "2026-12-30",
+      "ma_200d": 4.7088,
+      "pct_from_ma": 7.46,
       "above_ma": true,
       "inversion": true,
       "inversion_reason": "Yields are inverse to bond prices. Yield above MA = bond prices falling.",
@@ -21,10 +21,10 @@
     "equities": {
       "name": "Equity Barometer (S&P 500)",
       "status": "ok",
-      "current": 7331.4399,
-      "current_date": "2026-12-30",
-      "ma_200d": 7402.0292,
-      "pct_from_ma": -0.95,
+      "current": 7265.6099,
+      "current_date": "2026-12-31",
+      "ma_200d": 7404.7768,
+      "pct_from_ma": -1.88,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -34,10 +34,10 @@
     "commodities": {
       "name": "Commodity Barometer (DJP)",
       "status": "ok",
-      "current": 44.14,
-      "current_date": "2026-12-30",
-      "ma_200d": 48.5102,
-      "pct_from_ma": -9.01,
+      "current": 45.28,
+      "current_date": "2026-12-31",
+      "ma_200d": 48.4998,
+      "pct_from_ma": -6.64,
       "above_ma": false,
       "inversion": false,
       "inversion_reason": null,
@@ -70,9 +70,9 @@
     },
     "credit_spread": {
       "name": "HY Credit Spread (OAS)",
-      "value": 3.51,
+      "value": 3.56,
       "one_year_low": 2.6,
-      "widening_from_low": 0.91,
+      "widening_from_low": 0.96,
       "warning_threshold": 3.0,
       "warning_widening_threshold": 3.0,
       "level_triggered": false,
@@ -82,7 +82,7 @@
     },
     "vix": {
       "name": "VIX (Implied Volatility)",
-      "value": 15.55,
+      "value": 16.82,
       "thresholds": {
         "elevated": 25,
         "high_fear": 30,

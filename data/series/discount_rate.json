@@ -3,13 +3,9 @@
   "unit": "percent",
   "frequency": "daily",
   "source": "https://fred.stlouisfed.org/series/DPCREDIT",
-  "updated": "2026-12-31T14:02:45Z",
+  "updated": "2027-01-01T14:42:05Z",
   "count": 4999,
   "data": [
-    [
-      "2007-11-01",
-      5.0
-    ],
     [
       "2007-11-02",
       5.0
@@ -20000,6 +19996,10 @@
     ],
     [
       "2026-12-29",
+      4.25
+    ],
+    [
+      "2026-12-30",
       4.25
     ]
   ]
